@@ -125,14 +125,12 @@
   <ItemGroup>
     <ClCompile Include="AppleTree.cpp" />
     <ClCompile Include="domashno2SDP.cpp" />
-    <ClCompile Include="Forest.cpp" />
     <ClCompile Include="myString.cpp" />
     <ClCompile Include="myVector.cpp" />
     <ClCompile Include="Parser.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AppleTree.h" />
-    <ClInclude Include="Forest.h" />
     <ClInclude Include="myString.h" />
     <ClInclude Include="myVector.h" />
     <ClInclude Include="Parser.h" />
